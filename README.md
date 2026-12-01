@@ -2,7 +2,7 @@
 
 Part 2 of 3 in the Wazuh SIEM Lab on Azure. This repository installs the three Wazuh central components on one host with the official installation assistant, then verifies that everything is running.
 
-Video walkthrough: [Full lab on YouTube](YOUTUBE_VIDEO_LINK_HERE)
+Video walkthrough: [Full lab on YouTube](https://youtu.be/Sv7vw-rw3vo)
 
 Previous part: `wazuh-azure-prereqs`
 Next part: `wazuh-agent-detection`
