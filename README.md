@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://i.imgur.com/m0AfMLb.png" alt="Wazuh logo"/>
+</p>
+
 # wazuh-install
 
 Part 2 of 3 in the Wazuh SIEM Lab on Azure. This repository installs the three Wazuh central components on one host with the official installation assistant, then verifies that everything is running.
